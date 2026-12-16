@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite the repository and its release."
+title: "Microplastics Research Toolkit"
+type: software
+version: 0.1.0
+date-released: 2026-12-16
+license: MIT
+abstract: "An early-stage R toolkit for transparent adsorption and desorption calculations in microplastics research."
